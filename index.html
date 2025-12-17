@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dil Passand | Guest Feedback</title>
+    <title>Dil Passand | Guest Experience</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -15,94 +15,73 @@
 
         body {
             font-family: 'Poppins', sans-serif;
-            margin: 0;
-            padding: 0;
-            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
+            margin: 0; padding: 0;
+            background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.85)), 
                         url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-attachment: fixed;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
+            background-size: cover; background-attachment: fixed;
+            display: flex; flex-direction: column; align-items: center;
+            color: #fff;
         }
 
-        .wrapper {
-            width: 90%;
-            max-width: 600px;
-            padding: 40px 0;
-        }
+        .wrapper { width: 90%; max-width: 600px; padding: 40px 0; }
 
+        /* FORM BOX */
         .card {
-            background: var(--glass-white);
-            padding: 30px;
-            border-radius: 20px;
-            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
-            border-top: 8px solid var(--gold);
-            margin-bottom: 40px;
+            background: var(--glass-white); padding: 35px; border-radius: 25px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.8); border-top: 10px solid var(--gold);
+            margin-bottom: 50px; color: var(--dark);
         }
 
-        h1 { font-family: 'Playfair Display', serif; color: var(--dark); margin: 0; text-align: center; font-size: 32px; }
-        .subtitle { text-align: center; font-size: 11px; letter-spacing: 3px; color: var(--gold); font-weight: 600; margin-bottom: 25px; text-transform: uppercase; }
+        h1 { font-family: 'Playfair Display', serif; font-size: 34px; margin: 0; text-align: center; }
+        .subtitle { text-align: center; font-size: 11px; color: var(--gold); letter-spacing: 4px; font-weight: 600; margin-bottom: 30px; text-transform: uppercase; }
 
-        label { font-weight: 600; font-size: 13px; color: var(--dark); text-transform: uppercase; letter-spacing: 1px; }
+        label { font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: #444; }
 
         .input-field {
-            width: 100%; padding: 14px; margin: 8px 0 20px 0;
+            width: 100%; padding: 14px; margin: 8px 0 22px 0;
             border: 1px solid #ddd; border-radius: 12px; box-sizing: border-box;
-            font-family: inherit; font-size: 15px; background: #fdfdfd;
+            font-family: inherit; font-size: 15px; background: #fafafa;
         }
 
         .btn-magic {
             background: #fff9e6; color: #856404; border: 1px dashed var(--gold);
             padding: 12px; width: 100%; margin-bottom: 15px; font-size: 12px;
-            border-radius: 8px; cursor: pointer; transition: 0.3s; font-weight: 600;
+            border-radius: 10px; cursor: pointer; font-weight: 600;
         }
 
         .btn-submit {
             background: var(--dark); color: var(--gold); border: 2px solid var(--gold);
-            padding: 18px; width: 100%; font-weight: 600; text-transform: uppercase;
+            padding: 18px; width: 100%; font-weight: 700; text-transform: uppercase;
             border-radius: 12px; cursor: pointer; letter-spacing: 2px; transition: 0.3s;
         }
 
-        .btn-submit:hover { background: var(--gold); color: var(--dark); }
+        .btn-submit:hover { background: var(--gold); color: var(--dark); transform: scale(1.02); }
 
+        /* WALL OF REVIEWS */
         .wall-header {
             color: var(--gold); font-family: 'Playfair Display', serif;
-            font-size: 30px; text-align: center; margin-bottom: 25px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            font-size: 32px; text-align: center; margin-bottom: 30px;
         }
 
         .review-item {
-            background: var(--glass-dark);
-            color: white;
-            padding: 25px;
-            border-radius: 18px;
-            margin-bottom: 20px;
-            border-left: 5px solid var(--gold);
-            position: relative;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            background: var(--glass-dark); padding: 25px; border-radius: 20px;
+            margin-bottom: 25px; border-left: 6px solid var(--gold);
+            position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.4);
         }
 
-        .review-item h4 { margin: 0; color: var(--gold); font-size: 18px; }
-        .review-item .dish-tag { 
-            display: inline-block; background: rgba(212, 175, 55, 0.2); 
-            color: var(--gold); padding: 4px 10px; border-radius: 5px; 
-            font-size: 12px; margin-top: 5px; font-weight: 600;
+        .review-item h4 { margin: 0; color: var(--gold); font-size: 18px; letter-spacing: 1px; }
+        .dish-tag { 
+            display: inline-block; background: rgba(212, 175, 55, 0.15); 
+            color: var(--gold); padding: 5px 12px; border-radius: 6px; 
+            font-size: 11px; margin-top: 8px; font-weight: 600;
         }
-        .review-item p { margin: 15px 0; font-weight: 300; font-size: 15px; line-height: 1.6; font-style: italic; }
-        .review-item .date { font-size: 11px; opacity: 0.4; text-align: right; }
-
-        .rating-stars { color: var(--gold); font-size: 18px; }
-
-        .delete-btn {
-            position: absolute; top: 15px; right: 15px;
-            background: rgba(255,255,255,0.1); border: none; color: #ff6b6b;
-            cursor: pointer; font-size: 18px; width: 30px; height: 30px; border-radius: 50%;
-        }
+        .review-item p { margin: 18px 0; font-weight: 300; font-size: 15px; line-height: 1.7; font-style: italic; color: #eee; }
+        .date { font-size: 10px; opacity: 0.4; text-align: right; }
+        .rating-stars { color: var(--gold); font-size: 18px; margin-bottom: 5px; }
 
         @media (max-width: 480px) {
-            .card { padding: 20px; }
-            h1 { font-size: 26px; }
+            .card { padding: 25px 15px; }
+            h1 { font-size: 28px; }
         }
     </style>
 </head>
@@ -114,13 +93,13 @@
         <div class="subtitle">A Tradition of Taste</div>
 
         <form id="reviewForm">
-            <label>Full Name</label>
-            <input type="text" id="custName" class="input-field" placeholder="E.g. Ali Khan" required>
+            <label>Guest Name</label>
+            <input type="text" id="custName" class="input-field" placeholder="Full Name" required>
 
-            <label>What did you enjoy today?</label>
-            <input type="text" id="custDish" class="input-field" placeholder="E.g. Special Biryani, Kabab" required>
+            <label>Your Favorite Dish Today?</label>
+            <input type="text" id="custDish" class="input-field" placeholder="E.g. Special Seekh Kabab, Mutton Biryani" required>
 
-            <label>Rate your Experience</label>
+            <label>Rating</label>
             <select id="custRating" class="input-field">
                 <option value="5">★★★★★ Excellent</option>
                 <option value="4">★★★★ Very Good</option>
@@ -129,97 +108,104 @@
                 <option value="1">★ Terrible</option>
             </select>
 
-            <label>Your Feedback</label>
-            <button type="button" class="btn-magic" onclick="generateReview()">✨ Auto-Generate a Review</button>
-            <textarea id="custComment" class="input-field" rows="3" placeholder="Tell us more..."></textarea>
+            <label>Feedback</label>
+            <button type="button" class="btn-magic" onclick="generateReview()">✨ Click to generate review text</button>
+            <textarea id="custComment" class="input-field" rows="3" placeholder="Tell us about the quality..."></textarea>
 
-            <button type="submit" class="btn-submit">Post Review</button>
+            <button type="submit" class="btn-submit" id="submitBtn">Submit to Cloud</button>
         </form>
     </div>
 
-    <div class="wall-header">Guest Reviews</div>
-    <div id="reviewsContainer"></div>
+    <div class="wall-header">Guest Chronicles</div>
+    <div id="reviewsContainer">
+        <p style="text-align:center; opacity:0.5;">Connecting to Dil Passand Cloud...</p>
+    </div>
 </div>
 
-<script>
-    const reviewForm = document.getElementById('reviewForm');
-    const reviewsContainer = document.getElementById('reviewsContainer');
+<script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+    import { getFirestore, collection, addDoc, onSnapshot, query, orderBy } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
 
-    function generateReview() {
-        const dish = document.getElementById('custDish').value || "the food";
-        const ideas = [
-            `The ${dish} was absolutely fantastic! The spices were perfectly balanced.`,
-            `Highly recommend the ${dish}. Best version of this dish I've had in a long time.`,
-            `Great service and the ${dish} was served hot and fresh. Five stars!`,
-            `Dil Passand never disappoints. The ${dish} was rich in flavor and very satisfying.`
-        ];
-        document.getElementById('custComment').value = ideas[Math.floor(Math.random() * ideas.length)];
-    }
+    // ==========================================
+    // PASTE YOUR FIREBASE CONFIG HERE
+    // ==========================================
+ const firebaseConfig = {
+  apiKey: "AIzaSyBVP59nHbaS4DhkE5g_N2h_iUyXEMATsO8",
+  authDomain: "dil-pasand.firebaseapp.com",
+  projectId: "dil-pasand",
+  storageBucket: "dil-pasand.firebasestorage.app",
+  messagingSenderId: "323765895048",
+  appId: "1:323765895048:web:354715a4643f99d6e3843d",
+  measurementId: "G-JM7XVSWPMJ"
+};
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const reviewsCol = collection(db, "reviews");
 
-    function deleteReview(index) {
-        if(confirm("Delete this review permanently?")) {
-            let reviews = JSON.parse(localStorage.getItem('dilPassandReviews')) || [];
-            reviews.splice(index, 1);
-            localStorage.setItem('dilPassandReviews', JSON.stringify(reviews));
-            renderReviews();
-        }
-    }
-
-    function renderReviews() {
-        reviewsContainer.innerHTML = "";
-        // Fetch from LocalStorage - this ensures they don't disappear on refresh
-        const reviews = JSON.parse(localStorage.getItem('dilPassandReviews')) || [];
+    // FUNCTION: LOAD REVIEWS LIVE
+    const q = query(reviewsCol, orderBy("timestamp", "desc"));
+    onSnapshot(q, (snapshot) => {
+        const container = document.getElementById('reviewsContainer');
+        container.innerHTML = "";
         
-        if(reviews.length === 0) {
-            reviewsContainer.innerHTML = "<p style='text-align:center; color:white; opacity:0.5;'>No reviews yet. Be our first critic!</p>";
+        if(snapshot.empty) {
+            container.innerHTML = "<p style='text-align:center; opacity:0.5;'>No reviews yet. Be the first to write!</p>";
             return;
         }
 
-        reviews.slice().reverse().forEach((rev, i) => {
-            const actualIndex = reviews.length - 1 - i;
+        snapshot.forEach((doc) => {
+            const rev = doc.data();
             const div = document.createElement('div');
             div.className = 'review-item';
             div.innerHTML = `
-                <button class="delete-btn" onclick="deleteReview(${actualIndex})">×</button>
                 <div class="rating-stars">${'★'.repeat(rev.rating)}${'☆'.repeat(5-rev.rating)}</div>
                 <h4>${rev.name}</h4>
                 <div class="dish-tag">Ordered: ${rev.dish}</div>
                 <p>"${rev.comment}"</p>
                 <div class="date">${rev.date}</div>
             `;
-            reviewsContainer.appendChild(div);
+            container.appendChild(div);
         });
-    }
-
-    reviewForm.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        const newReview = {
-            name: document.getElementById('custName').value,
-            dish: document.getElementById('custDish').value,
-            rating: parseInt(document.getElementById('custRating').value),
-            comment: document.getElementById('custComment').value || "Delicious!",
-            date: new Date().toLocaleString('en-US', { 
-                day: 'numeric', 
-                month: 'short', 
-                year: 'numeric',
-                hour: '2-digit', 
-                minute: '2-digit' 
-            })
-        };
-
-        const reviews = JSON.parse(localStorage.getItem('dilPassandReviews')) || [];
-        reviews.push(newReview);
-        localStorage.setItem('dilPassandReviews', JSON.stringify(reviews));
-
-        reviewForm.reset();
-        renderReviews();
-        
-        window.scrollTo({ top: document.querySelector('.wall-header').offsetTop - 20, behavior: 'smooth' });
     });
 
-    // Run this when page loads
-    document.addEventListener('DOMContentLoaded', renderReviews);
+    // FUNCTION: SUBMIT REVIEW
+    document.getElementById('reviewForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const btn = document.getElementById('submitBtn');
+        btn.innerText = "Syncing...";
+        btn.disabled = true;
+
+        try {
+            await addDoc(reviewsCol, {
+                name: document.getElementById('custName').value,
+                dish: document.getElementById('custDish').value,
+                rating: parseInt(document.getElementById('custRating').value),
+                comment: document.getElementById('custComment').value || "Delicious food!",
+                date: new Date().toLocaleString('en-US', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' }),
+                timestamp: Date.now()
+            });
+            document.getElementById('reviewForm').reset();
+            window.scrollTo({ top: document.querySelector('.wall-header').offsetTop - 50, behavior: 'smooth' });
+        } catch (error) {
+            alert("Connection Error: " + error.message);
+        } finally {
+            btn.innerText = "Submit to Cloud";
+            btn.disabled = false;
+        }
+    });
+
+    // WINDOW FUNCTION FOR MAGIC BUTTON
+    window.generateReview = function() {
+        const dish = document.getElementById('custDish').value || "meal";
+        const options = [
+            `The ${dish} was exceptional! Pure authentic taste.`,
+            `Amazing service and the ${dish} was cooked to perfection.`,
+            `Best ${dish} I've had in a long time. Definitely worth the visit!`,
+            `Dil Passand never fails. Highly recommend trying their ${dish}.`
+        ];
+        document.getElementById('custComment').value = options[Math.floor(Math.random() * options.length)];
+    }
 </script>
 
 </body>
