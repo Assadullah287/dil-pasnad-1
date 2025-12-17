@@ -9,15 +9,15 @@
         :root {
             --gold: #D4AF37;
             --dark: #1a1a1a;
-            --glass-white: rgba(255, 255, 255, 0.95);
-            --glass-dark: rgba(0, 0, 0, 0.85);
+            --glass-white: rgba(255, 255, 255, 0.98);
+            --glass-dark: rgba(20, 20, 20, 0.95);
         }
 
         body {
             font-family: 'Poppins', sans-serif;
             margin: 0;
             padding: 0;
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), 
                         url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1920&q=80');
             background-size: cover;
             background-attachment: fixed;
@@ -32,77 +32,78 @@
             padding: 40px 0;
         }
 
-        /* FORM SECTION */
         .card {
             background: var(--glass-white);
             padding: 30px;
             border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            border-top: 6px solid var(--gold);
-            margin-bottom: 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.6);
+            border-top: 8px solid var(--gold);
+            margin-bottom: 40px;
         }
 
-        h1 { font-family: 'Playfair Display', serif; color: var(--dark); margin: 0; text-align: center; }
-        .subtitle { text-align: center; font-size: 12px; letter-spacing: 2px; color: #666; margin-bottom: 25px; }
+        h1 { font-family: 'Playfair Display', serif; color: var(--dark); margin: 0; text-align: center; font-size: 32px; }
+        .subtitle { text-align: center; font-size: 11px; letter-spacing: 3px; color: var(--gold); font-weight: 600; margin-bottom: 25px; text-transform: uppercase; }
 
-        label { font-weight: 600; font-size: 14px; color: var(--dark); }
+        label { font-weight: 600; font-size: 13px; color: var(--dark); text-transform: uppercase; letter-spacing: 1px; }
 
         .input-field {
-            width: 100%; padding: 12px; margin: 8px 0 18px 0;
-            border: 1px solid #ddd; border-radius: 10px; box-sizing: border-box;
-            font-family: inherit;
+            width: 100%; padding: 14px; margin: 8px 0 20px 0;
+            border: 1px solid #ddd; border-radius: 12px; box-sizing: border-box;
+            font-family: inherit; font-size: 15px; background: #fdfdfd;
         }
 
-        /* BUTTONS */
         .btn-magic {
-            background: #f8f8f8; color: #666; border: 1px dashed var(--gold);
-            padding: 10px; width: 100%; margin-bottom: 15px; font-size: 11px;
-            border-radius: 8px; cursor: pointer; transition: 0.3s;
+            background: #fff9e6; color: #856404; border: 1px dashed var(--gold);
+            padding: 12px; width: 100%; margin-bottom: 15px; font-size: 12px;
+            border-radius: 8px; cursor: pointer; transition: 0.3s; font-weight: 600;
         }
 
         .btn-submit {
-            background: var(--dark); color: var(--gold); border: none;
-            padding: 16px; width: 100%; font-weight: 600; text-transform: uppercase;
-            border-radius: 10px; cursor: pointer; letter-spacing: 1px;
+            background: var(--dark); color: var(--gold); border: 2px solid var(--gold);
+            padding: 18px; width: 100%; font-weight: 600; text-transform: uppercase;
+            border-radius: 12px; cursor: pointer; letter-spacing: 2px; transition: 0.3s;
         }
 
-        /* REVIEWS SECTION */
+        .btn-submit:hover { background: var(--gold); color: var(--dark); }
+
         .wall-header {
-            color: var(--gold);
-            font-family: 'Playfair Display', serif;
-            font-size: 28px;
-            text-align: center;
-            margin-bottom: 20px;
-            border-bottom: 1px solid rgba(212, 175, 55, 0.3);
-            padding-bottom: 10px;
+            color: var(--gold); font-family: 'Playfair Display', serif;
+            font-size: 30px; text-align: center; margin-bottom: 25px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
         }
 
         .review-item {
             background: var(--glass-dark);
             color: white;
-            padding: 20px;
-            border-radius: 15px;
-            margin-bottom: 15px;
-            border-left: 4px solid var(--gold);
+            padding: 25px;
+            border-radius: 18px;
+            margin-bottom: 20px;
+            border-left: 5px solid var(--gold);
             position: relative;
-            animation: fadeIn 0.5s ease;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
         }
 
-        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .review-item h4 { margin: 0; color: var(--gold); font-size: 18px; }
+        .review-item .dish-tag { 
+            display: inline-block; background: rgba(212, 175, 55, 0.2); 
+            color: var(--gold); padding: 4px 10px; border-radius: 5px; 
+            font-size: 12px; margin-top: 5px; font-weight: 600;
+        }
+        .review-item p { margin: 15px 0; font-weight: 300; font-size: 15px; line-height: 1.6; font-style: italic; }
+        .review-item .date { font-size: 11px; opacity: 0.4; text-align: right; }
 
-        .review-item h4 { margin: 0; color: var(--gold); }
-        .review-item p { margin: 10px 0; font-weight: 300; font-size: 14px; line-height: 1.5; }
-        .review-item .date { font-size: 11px; opacity: 0.5; }
-
-        .rating-stars { color: var(--gold); margin-bottom: 5px; }
+        .rating-stars { color: var(--gold); font-size: 18px; }
 
         .delete-btn {
             position: absolute; top: 15px; right: 15px;
-            background: none; border: none; color: #ff4d4d;
-            cursor: pointer; font-size: 18px; opacity: 0.3;
+            background: rgba(255,255,255,0.1); border: none; color: #ff6b6b;
+            cursor: pointer; font-size: 18px; width: 30px; height: 30px; border-radius: 50%;
         }
-        .delete-btn:hover { opacity: 1; }
 
+        @media (max-width: 480px) {
+            .card { padding: 20px; }
+            h1 { font-size: 26px; }
+        }
     </style>
 </head>
 <body>
@@ -110,13 +111,16 @@
 <div class="wrapper">
     <div class="card">
         <h1>Dil Passand</h1>
-        <div class="subtitle">A TRADITION OF TASTE</div>
+        <div class="subtitle">A Tradition of Taste</div>
 
         <form id="reviewForm">
-            <label>Your Name</label>
-            <input type="text" id="custName" class="input-field" placeholder="Enter your name" required>
+            <label>Full Name</label>
+            <input type="text" id="custName" class="input-field" placeholder="E.g. Ali Khan" required>
 
-            <label>Rating</label>
+            <label>What did you enjoy today?</label>
+            <input type="text" id="custDish" class="input-field" placeholder="E.g. Special Biryani, Kabab" required>
+
+            <label>Rate your Experience</label>
             <select id="custRating" class="input-field">
                 <option value="5">★★★★★ Excellent</option>
                 <option value="4">★★★★ Very Good</option>
@@ -125,17 +129,16 @@
                 <option value="1">★ Terrible</option>
             </select>
 
-            <label>Experience</label>
-            <button type="button" class="btn-magic" onclick="generateReview()">✨ Auto-write Feedback for me</button>
-            <textarea id="custComment" class="input-field" rows="3" placeholder="Tell us about your meal..."></textarea>
+            <label>Your Feedback</label>
+            <button type="button" class="btn-magic" onclick="generateReview()">✨ Auto-Generate a Review</button>
+            <textarea id="custComment" class="input-field" rows="3" placeholder="Tell us more..."></textarea>
 
-            <button type="submit" class="btn-submit">Submit Feedback</button>
+            <button type="submit" class="btn-submit">Post Review</button>
         </form>
     </div>
 
-    <div class="wall-header">Wall of Reviews</div>
-    <div id="reviewsContainer">
-        </div>
+    <div class="wall-header">Guest Reviews</div>
+    <div id="reviewsContainer"></div>
 </div>
 
 <script>
@@ -143,27 +146,35 @@
     const reviewsContainer = document.getElementById('reviewsContainer');
 
     function generateReview() {
+        const dish = document.getElementById('custDish').value || "the food";
         const ideas = [
-            "The flavors at Dil Passand are unmatched! Best dining experience in a long time.",
-            "Loved the authentic taste and the staff was so welcoming. Definitely coming back!",
-            "Generous portions and incredible spices. A must-visit restaurant!",
-            "Clean environment and fast service. The food was hot and delicious."
+            `The ${dish} was absolutely fantastic! The spices were perfectly balanced.`,
+            `Highly recommend the ${dish}. Best version of this dish I've had in a long time.`,
+            `Great service and the ${dish} was served hot and fresh. Five stars!`,
+            `Dil Passand never disappoints. The ${dish} was rich in flavor and very satisfying.`
         ];
         document.getElementById('custComment').value = ideas[Math.floor(Math.random() * ideas.length)];
     }
 
     function deleteReview(index) {
-        let reviews = JSON.parse(localStorage.getItem('dilPassandReviews')) || [];
-        reviews.splice(index, 1);
-        localStorage.setItem('dilPassandReviews', JSON.stringify(reviews));
-        renderReviews();
+        if(confirm("Delete this review permanently?")) {
+            let reviews = JSON.parse(localStorage.getItem('dilPassandReviews')) || [];
+            reviews.splice(index, 1);
+            localStorage.setItem('dilPassandReviews', JSON.stringify(reviews));
+            renderReviews();
+        }
     }
 
     function renderReviews() {
         reviewsContainer.innerHTML = "";
+        // Fetch from LocalStorage - this ensures they don't disappear on refresh
         const reviews = JSON.parse(localStorage.getItem('dilPassandReviews')) || [];
         
-        // Newest reviews at the top of the list
+        if(reviews.length === 0) {
+            reviewsContainer.innerHTML = "<p style='text-align:center; color:white; opacity:0.5;'>No reviews yet. Be our first critic!</p>";
+            return;
+        }
+
         reviews.slice().reverse().forEach((rev, i) => {
             const actualIndex = reviews.length - 1 - i;
             const div = document.createElement('div');
@@ -172,24 +183,29 @@
                 <button class="delete-btn" onclick="deleteReview(${actualIndex})">×</button>
                 <div class="rating-stars">${'★'.repeat(rev.rating)}${'☆'.repeat(5-rev.rating)}</div>
                 <h4>${rev.name}</h4>
+                <div class="dish-tag">Ordered: ${rev.dish}</div>
                 <p>"${rev.comment}"</p>
                 <div class="date">${rev.date}</div>
             `;
             reviewsContainer.appendChild(div);
         });
-
-        if(reviews.length === 0) {
-            reviewsContainer.innerHTML = "<p style='text-align:center; color:white; opacity:0.5;'>No reviews yet. Be the first!</p>";
-        }
     }
 
     reviewForm.addEventListener('submit', (e) => {
         e.preventDefault();
+        
         const newReview = {
             name: document.getElementById('custName').value,
+            dish: document.getElementById('custDish').value,
             rating: parseInt(document.getElementById('custRating').value),
-            comment: document.getElementById('custComment').value || "No comment provided.",
-            date: new Date().toLocaleString('en-US', { hour12: true })
+            comment: document.getElementById('custComment').value || "Delicious!",
+            date: new Date().toLocaleString('en-US', { 
+                day: 'numeric', 
+                month: 'short', 
+                year: 'numeric',
+                hour: '2-digit', 
+                minute: '2-digit' 
+            })
         };
 
         const reviews = JSON.parse(localStorage.getItem('dilPassandReviews')) || [];
@@ -199,11 +215,11 @@
         reviewForm.reset();
         renderReviews();
         
-        // Smooth scroll to the new review
-        window.scrollTo({ top: document.querySelector('.wall-header').offsetTop, behavior: 'smooth' });
+        window.scrollTo({ top: document.querySelector('.wall-header').offsetTop - 20, behavior: 'smooth' });
     });
 
-    renderReviews();
+    // Run this when page loads
+    document.addEventListener('DOMContentLoaded', renderReviews);
 </script>
 
 </body>
